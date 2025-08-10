@@ -20,4 +20,4 @@ promedio = sumatoria/materias
 print("***RESULTADO***")
 print(F'Hols {nombre} tu promedio para el 5to semestre es: {promedio}')
 
-# Mi nombre es luis fernando rincon garces y mi  promedio fue de 4.26
+# Mi nombre es Luis Fernando rincon garces y mi  promedio fue de 4.26
